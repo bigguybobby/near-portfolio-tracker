@@ -1,0 +1,12 @@
+{
+  "accounts": [
+    "example.near",
+    "vault.example.near"
+  ],
+  "tokens": [
+    "wrap.near",
+    "token.sweat",
+    "usdt.tether-token.near"
+  ],
+  "rpc_url": "https://rpc.mainnet.near.org"
+}
